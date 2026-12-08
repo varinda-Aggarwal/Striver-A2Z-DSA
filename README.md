@@ -10,27 +10,27 @@ Progress Tracker
 | Topic               | Problems Solved | Status      |
 | ------------------- | --------------- | ----------- |
 | Basics              | 1               | Completed   |
-| Basic Recursion     | 7               | Completed   |
+| Recursion           | 7               | Pending     |
 | Hashing             | 2               | Completed   |
-| Sorting             | 5               | In Progress |
-| Arrays              | 29              | In Progress |
+| Sorting             | 5               | Completed   |
+| Arrays              | 49              | In Progress |
 | Binary Search       | 0               | Pending     |
-| Strings             | 0               | Pending     |
+| Strings             | 19              | In Progress |
 | Linked List         | 32              | Completed   |
 | Doubly Linked List  | 6               | Completed   |
-| Recusrion           | 7               | Completed   |
-| Bit Manipulation    | 7               | In Progress |
-| Stack & Queue       | 0               | Pending     |
-| Sliding Window      | 0               | Pending     |
+| Bit Manipulation    | 7               | Completed   |
+| Stack               | 17              | In Progress |
+| Queue               | 0               | Pending     |
+| Sliding Window      | 16              | Completed   |
 | Heaps               | 0               | Pending     |
-| Greedy Algorithms   | 0               | Pending     |
-| Trees               | 0               | Pending     |
+| Greedy Algorithms   | 5               | In Progress |
+| Binary SearchTrees  | 21              | In Progress |
 | Graphs              | 0               | Pending     |
 | Dynamic Programming | 0               | Pending     |
 
-Total Solved: 89
-Active Topic: Arrays
-Next: Binary Search → Strings (both this month)
+Total Solved: 195
+Active Topic: Binary Search Trees
+Next: Graphs 
 
 Approach
 For most problems, I follow a three-step process:
@@ -43,16 +43,20 @@ This mirrors how I would walk through a problem in a real interview.
 
 Repository Structure
 Striver-A2Z-DSA/
-|── Basics/
-|── Recursion/
-|── Hashing/
-|── BitManipulation/
-|── LinkedList/
-|── DoublyLinkedList/
-|── Sorting/
-|── Arrays/
-|── BinarySearch/     (Upcoming)
-|__ Strings/          (Upcoming)
+├── Arrays/
+├── BasicHashing/
+├── Basics/
+├── BinarySearchTrees/
+├── BitManipulation/
+├── DoublyLinkedList/
+├── GreedyProblems/
+├── LinkedList/
+├── Recursion/
+├── SlidingWindow/
+├── Sorting/
+├── StackAndQueueImplementation/
+├── Stacks/
+└── Strings/
 
 Tech
 Language: Java
