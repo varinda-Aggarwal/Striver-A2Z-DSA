@@ -26,12 +26,12 @@ package BinarySearchTrees;
 public class InsertIntoABinarySearchTree {
 
     // Definition of TreeNode
-    public static class Node {
+    public static class TreeNode {
         int val;
-        Node left;
-        Node right;
+        TreeNode left;
+        TreeNode right;
 
-        Node(int val) {
+        TreeNode(int val) {
             this.val = val;
         }
     }
